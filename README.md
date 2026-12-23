@@ -14,6 +14,10 @@
 
 **AAAI 2027** (Main Technical Track)
 
+[![Project Page](https://img.shields.io/badge/Project%20Page-Firefly-0E6B53?style=flat-square)](https://brain-inspired-computing-lab.github.io/Firefly/)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.36394-b31b1b?style=flat-square)](https://arxiv.org/abs/2612.36394)
+[![AAAI 2027](https://img.shields.io/badge/AAAI-2027-1F3666?style=flat-square)](https://arxiv.org/abs/2612.36394)
+
 ---
 
 Firefly is a multiplier-free spiking state-space model (SSM) designed for biomedical sequence modeling and bit-exact parallel inference. Building on [SpikeMamba](https://github.com/Brain-Inspired-Computing-Lab/SpikeMamba), Firefly removes the sequential bottleneck and real-valued operands of prior spiking SSMs:
@@ -33,7 +37,10 @@ Firefly is a multiplier-free spiking state-space model (SSM) designed for biomed
 
 Si Yong Lee, Hawon Park, Ryangjin Lee, and Yoon Seok Yang.
 
-*Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)*, 2027.
+*Proceedings of the 41st Annual AAAI Conference on Artificial Intelligence (AAAI)*, 2027.
+
+- **Paper (arXiv):** [arXiv:2612.36394](https://arxiv.org/abs/2612.36394) ([PDF](https://arxiv.org/pdf/2612.36394))
+- **Project Page:** [https://brain-inspired-computing-lab.github.io/Firefly/](https://brain-inspired-computing-lab.github.io/Firefly/)
 
 ---
 
@@ -187,9 +194,13 @@ If you use Firefly in your research, please cite our AAAI 2027 paper:
 
 ```bibtex
 @inproceedings{lee2027firefly,
-  title={Firefly: Multiplier-Free Spiking State-Space Models for Bit-Exact Parallel On-Device Deployment},
-  author={Lee, Si Yong and Park, Hawon and Lee, Ryangjin and Yang, Yoon Seok},
-  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
-  year={2027}
+  title         = {Firefly: Multiplier-Free Spiking State-Space Models for Bit-Exact Parallel On-Device Deployment},
+  author        = {Lee, Si Yong and Park, Hawon and Lee, Ryangjin and Yang, Yoon Seok},
+  booktitle     = {Proceedings of the 41st Annual AAAI Conference on Artificial Intelligence (AAAI)},
+  year          = {2027},
+  eprint        = {2612.36394},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2612.36394}
 }
 ```
